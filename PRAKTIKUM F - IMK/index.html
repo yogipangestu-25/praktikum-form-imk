@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Pendaftaran Anggota Baru HIMMAH</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="form-card">
+      <header class="card-header">
+        <span class="badge">Formulir Resmi</span>
+        <h1>Pendaftaran Anggota Baru HIMMAH</h1>
+        <p class="subtitle">Silakan lengkapi data di bawah ini dengan benar.</p>
+      </header>
+
+      <form action="#" method="get">
+        <div class="form-group">
+          <label for="nama">Nama Lengkap <span class="required">*</span></label>
+          <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" minlength="3" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nim">NIM <span class="required">*</span></label>
+            <input type="text" id="nim" name="nim" placeholder="Contoh: 250305000" required>
+          </div>
+
+          <div class="form-group">
+            <label for="prodi">Program Studi <span class="required">*</span></label>
+            <select id="prodi" name="prodi" required>
+              <option value="">-- Pilih Program Studi --</option>
+
+              <optgroup label="FMIPA (Matematika & IPA)">
+                <option value="Pendidikan Matematika">Pendidikan Matematika</option>
+                <option value="Pendidikan Fisika">Pendidikan Fisika</option>
+                <option value="Pendidikan Biologi">Pendidikan Biologi</option>
+                <option value="Pendidikan Informatika">Pendidikan Informatika</option>
+                <option value="Statistika">Statistika</option>
+              </optgroup>
+
+              <optgroup label="FIP (Ilmu Pendidikan)">
+                <option value="Pendidikan Guru Sekolah Dasar (PGSD)">PGSD</option>
+                <option value="Pendidikan Guru PAUD (PG-PAUD)">PG-PAUD</option>
+                <option value="Bimbingan dan Konseling (BK)">Bimbingan dan Konseling (BK)</option>
+                <option value="Pendidikan Jasmani">PENJAS</option>
+                <option value="Pendidikan Ekonomi">Pendidikan Ekonomi</option>
+                <option value="Pendidikan Geografi">Pendidikan Geografi</option>
+                <option value="Pendidikan Sejarah">Pendidikan Sejarah</option>
+                <option value="Pendidikan Sosiologi">Pendidikan Sosiologi</option>
+              </optgroup>
+
+              <optgroup label="FBSH (Bahasa, Seni & Humaniora)">
+                <option value="Pendidikan Bahasa dan Sastra Indonesia">Pendidikan Bahasa dan Sastra Indonesia</option>
+                <option value="Pendidikan Bahasa Inggris">Pendidikan Bahasa Inggris</option>
+                <option value="Pendidikan Seni Drama, Tari & Musik (Sendratasik)">Sendratasik</option>
+              </optgroup>
+
+              <optgroup label="Fakultas Teknik">
+                <option value="Teknik Informatika">Teknik Informatika</option>
+                <option value="Sistem Informasi">Sistem Informasi</option>
+                <option value="Teknik Lingkungan">Teknik Lingkungan</option>
+                <option value="Teknik Komputer">Teknik Komputer</option>
+              </optgroup>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Kampus / Aktif <span class="required">*</span></label>
+          <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="catatan">Harapan / Pertanyaan <span class="optional">(Opsional)</span></label>
+          <textarea id="catatan" name="catatan" rows="3" placeholder="Tuliskan pertanyaan jika ada..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Kirim Pendaftaran</button>
+      </form>
+
+      <footer class="card-footer">
+        <p>Pastikan data bertanda <span class="required">*</span> telah diisi dengan benar sebelum mengirim.</p>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
